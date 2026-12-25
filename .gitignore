@@ -1,0 +1,20 @@
+# Secrets: never commit these
+.env
+*.env
+!.env.example
+secrets/
+
+# Your filled-in briefs hold real names
+my-briefs/
+*.pem
+*.key
+
+# Database backups contain every bot's data
+backups/
+*.dump
+*.sql.gz
+*.bak
+
+# Editor and OS noise
+.DS_Store
+*.swp
